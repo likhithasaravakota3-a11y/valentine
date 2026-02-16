@@ -1,0 +1,94 @@
+body {
+    background-color: #ffcad4; /* Light pink background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    min-height: 450px;
+}
+
+.screen {
+    display: none;
+}
+
+.active {
+    display: block;
+}
+
+h1 { color: #d00000; }
+.pink-text { color: #ff4d6d; }
+
+img {
+    width: 160px;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #ff4d6d;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.yes-btn:hover {
+    background-color: #d00000;
+    transform: scale(1.1);
+}
+
+#noBtn {
+    position: absolute;
+    background-color: #555;
+}
+
+/* Quiz Styling */
+.quiz-option {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+}
+
+/* Photo Grid */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.photo-card {
+    background: #fff0f3;
+    padding: 5px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.photo-card p {
+    font-size: 0.7rem;
+    margin: 5px 0;
+    font-weight: bold;
+}
