@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div id="screen1" class="screen active">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHpueGZicHpsbmx6bmx6bmx6bmx6bmx6bmx6bmx6bmx6bmx6JmFjdGlvbj1jbGljayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif" alt="Cute bear">
+            <h1>Will you be mine Nana? 🥺</h1>
+            <p>Life is an incredible journey, and I want to spend every second of it with you.</p>
+            <div class="buttons">
+                <button class="yes-btn" onclick="nextScreen(2)">YES</button>
+                <button id="noBtn" onmouseover="moveButton()">NO</button>
+            </div>
+        </div>
+
+        <div id="screen2" class="screen">
+            <h2 class="pink-text">Quiz for you 🥳</h2>
+            <div class="quiz-box">
+                <p>Who is the absolute 'Boss' in this relationship? 👑</p>
+                <button class="quiz-option" onclick="nextScreen(3)">Obviously You ❤️</button>
+                <button class="quiz-option" onclick="wrongAnswer(this)">Me</button>
+                <button class="quiz-option" onclick="wrongAnswer(this)">Mom</button>
+                <button class="quiz-option" onclick="wrongAnswer(this)">sis</button>
+            </div>
+        </div>
+
+        <div id="screen3" class="screen">
+            <h2 class="pink-text"> You have a surprise Nana, look into this 😍</h2>
+            <div class="photo-grid">
+                <div class="photo-card">
+                    <img src="c:\Users\sarav\Desktop\mine\img 1.jpeg" alt="Memory 1">
+                    <p> Thankyou for coming into my life nana</p>
+                </div>
+                <div class="photo-card">
+                    <img src="c:\Users\sarav\Desktop\mine\img 2.jpg" alt="Memory 2">
+                    <p>The best moment with you</p>
+                </div>
+                <div class="photo-card">
+                    <img src="c:\Users\sarav\Desktop\mine\img 62.jpeg" alt="Memory 3">
+                    <p> Beautiful day for us </p>
+                </div>
+                <div class="photo-card">
+                    <img src="c:\Users\sarav\Desktop\mine\img 4.jpeg" alt="Memory 4">
+                    <p>built forever</p>
+                </div>
+            </div>
+            <h3 style="margin-top: 20px;">You are my forever ❤️</h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
